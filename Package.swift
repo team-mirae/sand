@@ -12,5 +12,6 @@ let package = Package(
         .target(name: "sand"),
         .executableTarget(name: "sandbox", dependencies: ["sand"]),
         .testTarget(name: "sandTests", dependencies: ["sand"]),
+        .testTarget(name: "sandboxTests", dependencies: ["sandbox"]),
     ]
 )

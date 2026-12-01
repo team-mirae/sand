@@ -14,6 +14,8 @@ open class Entity: Object {
     public internal(set) weak var state: State?
     /// Disabled entities (and their descendants) are skipped by updates.
     public var isEnabled = true
+    /// What to draw for this entity, if anything. Not persisted by save/load.
+    public var renderable: Renderable?
 
     public required init(name: String = "", id: ObjectID = ObjectID(), transform: Transform = .identity) {
         self.transform = transform
